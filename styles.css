@@ -79,6 +79,8 @@ a:hover { color: var(--indigo-dark); }
 .nav__inner { padding-top: 16px; padding-bottom: 16px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between; }
 .logo { display: flex; align-items: center; gap: 10px; text-decoration: none; color: #fff; }
 .logo:hover { color: #fff; }
+/* Crown mark: change its gold here (or set --gold) once the client's exact color is known */
+.logo__mark { color: var(--gold); flex: none; }
 .logo__text { display: flex; flex-direction: column; line-height: 1; font-family: var(--font-display); font-weight: 700; }
 .logo__name { font-size: 24px; letter-spacing: .14em; }
 .logo__sub { font-family: var(--font-body); font-size: 11px; font-weight: 600; letter-spacing: .42em; color: var(--gold-light); padding-top: 4px; }
@@ -225,7 +227,7 @@ a:hover { color: var(--indigo-dark); }
 .footer { background: var(--navy-900); color: var(--slate-400); font-size: 14px; }
 .footer__inner { padding-top: 48px; padding-bottom: 48px; display: flex; flex-wrap: wrap; gap: 24px 48px; justify-content: space-between; }
 .footer__brand { display: flex; flex-direction: column; gap: 8px; max-width: 340px; }
-.footer__name { font-family: var(--font-display); color: #fff; font-weight: 700; font-size: 18px; }
+.footer__name { display: flex; align-items: center; gap: 10px; font-family: var(--font-display); color: #fff; font-weight: 700; font-size: 18px; }
 .footer__links { display: flex; flex-wrap: wrap; gap: 8px 22px; max-width: 620px; }
 .footer__links a { color: var(--slate-300); text-decoration: none; }
 .footer__links a:hover { color: var(--gold-light); }
