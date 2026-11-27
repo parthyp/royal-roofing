@@ -69,7 +69,12 @@
       }
 
       var endpoint = form.getAttribute('data-endpoint');
-      if (!endpoint) { done(); return; }
+      if (!endpoint) {
+        // No form service connected yet: don't pretend the request was sent.
+        errorEl.innerHTML = 'Online requests aren’t connected yet. Please call or text <a href="tel:+19283104849">928-310-4849</a> and we’ll set up your free inspection.';
+        errorEl.hidden = false;
+        return;
+      }
 
       submitBtn.disabled = true;
       fetch(endpoint, {
@@ -80,7 +85,7 @@
         if (!res.ok) throw new Error('Request failed');
         done();
       }).catch(function () {
-        showError('Sorry, something went wrong sending your request. Please call us instead.');
+        showError('Sorry, something went wrong sending your request. Please call or text 928-310-4849.');
       }).then(function () {
         submitBtn.disabled = false;
       });

@@ -8,13 +8,21 @@ A one-page static site for Royal Roofing (Prescott, AZ), built from the "Roofing
 
 There is no build step. Open `index.html` in a browser, or host the folder on any static host (GitHub Pages, Netlify, Cloudflare Pages).
 
-## Before launch
+## Logo
 
-1. **Placeholders.** Search for `[` in `index.html` and replace each placeholder (`[YOUR PHONE]`, `[YOUR EMAIL]`, `[RATING]`, `[X]`, `[STREET ADDRESS]`, hours, reviews, customer names).
-2. **Phone and email links.** Replace `tel:0000000000` with your number (for example `tel:9285550123`) and `mailto:you@example.com` with your email.
-3. **Photos.** Swap each `[Photo: …]` placeholder for an `<img>` with descriptive `alt` text. See the comment in `styles.css` next to `.hero__img`.
-4. **Estimate form.** Set `data-endpoint` on `<form id="estimate-form">` to a form service URL (Formspree, Basin, Netlify Forms and so on). Until you do, submissions only show the thank-you message and are not sent anywhere.
-5. **Reviews link.** Point "Read all reviews →" at your Google Business profile.
+`images/` holds the logo, redrawn as clean vector art from the yard sign:
+
+- `logo.svg`: full stacked logo (crown, rooftops, ROYAL, ROOFING)
+- `logo-horizontal.svg`: header and footer version
+- `logo-mark.svg`: crown and rooftops only
+- `favicon.svg`: browser tab icon
+
+The lettering is converted to shapes, so the files look the same everywhere and need no fonts. They are designed for dark backgrounds.
+
+## Still to do
+
+1. **Estimate form.** Set `data-endpoint` on `<form id="estimate-form">` to a form service URL (Formspree, Basin, Netlify Forms and so on). Until then, the form tells visitors to call or text 928-310-4849.
+2. **Optional extras** once the client sends them: email, office address, hours, real Google reviews and job photos.
 
 ## Deploying
 

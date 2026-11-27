@@ -1,9 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="52" viewBox="0 0 64 52" fill="none">
-  <path d="M15 30L10.5 12.5 22.5 21 32 8.5 41.5 21 53.5 12.5 49 30Z" fill="#D9AE45" stroke="#D9AE45" stroke-width="2.5" stroke-linejoin="round"/>
-  <rect x="14" y="31.5" width="36" height="5" rx="1.5" fill="#D9AE45"/>
-  <circle cx="10.5" cy="10.5" r="3.2" fill="#D9AE45"/>
-  <circle cx="32" cy="5.5" r="3.6" fill="#D9AE45"/>
-  <circle cx="53.5" cy="10.5" r="3.2" fill="#D9AE45"/>
-  <path d="M32 21.5l3.5 4.5-3.5 4.5-3.5-4.5z" fill="#1B2457"/>
-  <path d="M4 50L32 39.5 60 50" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 212" role="img" aria-label="Royal Roofing">
+<title>Royal Roofing</title>
+<defs>
+  <linearGradient id="rr-gold" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#FFF3C4"/>
+    <stop offset=".32" stop-color="#FFCB4D"/>
+    <stop offset=".62" stop-color="#F59E0B"/>
+    <stop offset="1" stop-color="#B9580A"/>
+  </linearGradient>
+  <linearGradient id="rr-silver" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#FFFFFF"/>
+    <stop offset=".5" stop-color="#B8BDC6"/>
+    <stop offset="1" stop-color="#6E747E"/>
+  </linearGradient>
+</defs>
+<g fill="none" stroke="url(#rr-silver)" stroke-width="13" stroke-linecap="square" stroke-linejoin="miter">
+    <path d="M16 150L104 80L170 132"/>
+    <path d="M404 150L316 80L250 132"/>
+  </g>
+  <g fill="#E4E7EC"><rect x="93" y="118" width="10.6" height="10.6"/><rect x="106.4" y="118" width="10.6" height="10.6"/><rect x="93" y="131.4" width="10.6" height="10.6"/><rect x="106.4" y="131.4" width="10.6" height="10.6"/><rect x="303" y="118" width="10.6" height="10.6"/><rect x="316.4" y="118" width="10.6" height="10.6"/><rect x="303" y="131.4" width="10.6" height="10.6"/><rect x="316.4" y="131.4" width="10.6" height="10.6"/></g>
+  <g transform="translate(100 8)">
+    <path fill="url(#rr-gold)" stroke="#7A3A05" stroke-width="2" stroke-linejoin="round"
+      d="M30 150Q110 172 190 150L196 132C208 112 222 92 238 78C216 88 198 100 182 112L160 64L138 104L110 40L82 104L60 64L38 112C22 100 4 88 -18 78C-2 92 12 112 24 132Z"/>
+    <path fill="#7A3A05" opacity=".35" d="M27 140Q110 160 193 140L190 150Q110 172 30 150Z"/>
+    <g fill="#3B1B02" stroke="#FFE08A" stroke-width="1.5">
+      <path d="M60 140l5 6-5 6-5-6z"/><path d="M85 145l5 6-5 6-5-6z"/><path d="M110 147l6 7-6 7-6-7z"/>
+      <path d="M135 145l5 6-5 6-5-6z"/><path d="M160 140l5 6-5 6-5-6z"/>
+    </g>
+    <g fill="url(#rr-gold)" stroke="#7A3A05" stroke-width="1.5">
+      <circle cx="60" cy="60" r="6.5"/><circle cx="160" cy="60" r="6.5"/>
+      <path d="M110 0C121 12 121 25 110 37C99 25 99 12 110 0Z"/>
+      <path d="M108 34C98 20 82 20 84 33C90 27 98 28 104 38Z"/>
+      <path d="M112 34C122 20 138 20 136 33C130 27 122 28 116 38Z"/>
+      <rect x="97" y="31" width="26" height="6" rx="2"/>
+    </g>
+  </g>
 </svg>
